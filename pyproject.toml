@@ -1,0 +1,14 @@
+[project]
+name = "qzmc-ionq"
+version = "1.0.0"
+description = "qDRIFT and exactly compiled Quantum Zeno Monte Carlo (QZMC) for H2 on IonQ Forte: code, data and figures of the IonQ Research Credits closeout report"
+requires-python = ">=3.11"
+dependencies = [
+    "ffsim==0.0.80",
+    "matplotlib==3.11.2",
+    "pyscf==2.13.1",
+    "qiskit==2.4.1",
+    "qiskit-aer==0.17.2",
+    "qiskit-ionq==1.0.2",
+    "requests>=2.32",
+]

@@ -1,0 +1,54 @@
+{
+ "campaign": {
+  "backend": "forte-enterprise-1",
+  "job_id": "01a1f6a8-496c-72e3-bf08-a33ea3ca1e5d",
+  "n_circuits": 370,
+  "nmc": 90,
+  "shots": 427,
+  "beta": 1.0,
+  "r": 4,
+  "n_ref": 5,
+  "est_cost_usd": 9542.262999999966
+ },
+ "energy_err_mHa": {
+  "ex_psTrue": {
+   "err": 12.501298557649143,
+   "sigma_m_max": 7.957702995963506,
+   "kept_frac": 0.902601430470283,
+   "ref_mean": 0.9446706061273897
+  },
+  "qd_psTrue": {
+   "err": -86.56840561233147,
+   "sigma_m_max": 27.58405768479758,
+   "kept_frac": 0.8017342869801886,
+   "ref_mean": 0.7997540115503312
+  },
+  "ex_psFalse": {
+   "err": 14.328451011777599,
+   "sigma_m_max": 8.294301283471176,
+   "kept_frac": 1.0,
+   "ref_mean": 0.8960187353629976
+  },
+  "qd_psFalse": {
+   "err": -75.4871705977136,
+   "sigma_m_max": 28.254461715424615,
+   "kept_frac": 1.0,
+   "ref_mean": 0.6908665105386418
+  }
+ },
+ "zz_calibration": {
+  "job_id": "01a1fb1e-28fb-772c-b4ad-31303a94973b",
+  "n_circuits": 12,
+  "shots": 279,
+  "kappa": 0.09434317129629631,
+  "kappa_se": 0.0059406401097963175,
+  "kappa_pos": 0.10872395833333336,
+  "kappa_neg": 0.07996238425925922,
+  "e_zz_at_theta0_turn": 1.446759259259316e-05,
+  "e_1q_rad_max_abs": 0.0042269692821737676
+ },
+ "kappa_prediction": {
+  "E_err_at_kappa_fit_mHa": -104.88235742574173,
+  "E_err_at_kappa0_mHa": 6.2018610939620356
+ }
+}
